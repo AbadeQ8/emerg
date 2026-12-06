@@ -5,7 +5,7 @@
   "rebrands": {
     "falcontvproadm4": {
       "platform": "quick4k",
-      "version": 13,
+      "version": 14,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -21,7 +21,7 @@
           ],
           "codeServers": [
             {
-              "host": "http://android.abdu5.store:80/iptv/V6APK/API-V6APK.php",
+              "host": "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php",
               "xor": "VZkjFv51u129UP37cYaDw"
             }
           ],
@@ -45,8 +45,8 @@
         },
         "encrypted_string_domains": [
           {
-            "dom": "http://android.abdu5.store:80/iptv/V6APK/API-V6APK.php",
-            "url": "http://android.abdu5.store:80/iptv/V6APK/API-V6APK.php",
+            "dom": "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php",
+            "url": "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php",
             "userAgent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36"
           }
         ],
@@ -56,14 +56,8 @@
           "appUrl": ""
         },
         "domains_pool": [
-          "http://android.abdu5.store:80/iptv/V6APK/API-V6APK.php"
-        ],
-        "firebase": {
-          "apiKey": "AIzaSyDinsfjueratH-cBDLLnTDWlLdFQjC2ULA",
-          "appId": "1:825814917912:android:25060d378a68365996346d",
-          "projectId": "xapp-falcontvproadm4-d7eab",
-          "senderId": "825814917912"
-        }
+          "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php"
+        ]
       }
     }
   }
