@@ -5,7 +5,7 @@
   "rebrands": {
     "quick4ktvadm7": {
       "platform": "quick4k",
-      "version": 1,
+      "version": 2,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -16,7 +16,7 @@
           "country": "",
           "userpassServers": [
             {
-              "host": "http://m1i7n.store/player_api.php"
+              "host": "http://m6in5.site/player_api.php"
             }
           ],
           "codeServers": [
@@ -37,7 +37,7 @@
           "homeScreenUpdateTime": 3600,
           "epgUpdateTime": 86400,
           "refreshContentTime": 60,
-          "applicationUrl": "http://m1i7n.store/player_api.php"
+          "applicationUrl": "http://m6in5.site/player_api.php"
         },
         "encrypted_string_vpn": {
           "vpnEnabled": false,
