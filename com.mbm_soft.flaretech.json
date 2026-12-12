@@ -5,7 +5,7 @@
   "rebrands": {
     "flaretechplayeradm6": {
       "platform": "quick4k",
-      "version": 2,
+      "version": 3,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -57,7 +57,13 @@
         },
         "domains_pool": [
           "https://android.tornado-pro.xyz/iptv/v6/API-V6APK.php"
-        ]
+        ],
+        "firebase": {
+          "apiKey": "AIzaSyBh-oxVJOrRxtMs9Z2shrGlJM6htiuLJz8",
+          "appId": "1:757746604090:android:8450e4bade1426f5a63d03",
+          "projectId": "xapp-flaretechplayeradm-832c6",
+          "senderId": "757746604090"
+        }
       }
     }
   }
