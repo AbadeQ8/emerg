@@ -5,7 +5,7 @@
   "rebrands": {
     "quick4ktvadm7": {
       "platform": "quick4k",
-      "version": 2,
+      "version": 3,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -36,7 +36,7 @@
           "liveStreamHistoryLimit": 50,
           "homeScreenUpdateTime": 3600,
           "epgUpdateTime": 86400,
-          "refreshContentTime": 60,
+          "refreshContentTime": 360,
           "applicationUrl": "http://m6in5.site/player_api.php"
         },
         "encrypted_string_vpn": {
@@ -57,13 +57,7 @@
         },
         "domains_pool": [
           "http://android.quick4k.online/iptv/V6APK/API-V6APK.php"
-        ],
-        "firebase": {
-          "apiKey": "AIzaSyC7WG7sL2q5Nx5fVFYQJ3mH-Ulm8epbl_E",
-          "appId": "1:3233569918:android:4d25b72ba947ea5b9f4c2f",
-          "projectId": "xapp-quick4ktvadm7-3b52e",
-          "senderId": "3233569918"
-        }
+        ]
       }
     }
   }
