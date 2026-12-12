@@ -5,7 +5,7 @@
   "rebrands": {
     "erm8ktvadm9": {
       "platform": "quick4k",
-      "version": 3,
+      "version": 4,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -57,7 +57,13 @@
         },
         "domains_pool": [
           "http://android.erm8k.pro/iptv/V6APK/API-V6APK.php"
-        ]
+        ],
+        "firebase": {
+          "apiKey": "AIzaSyCHqtouWqWX0nLLpzYyNq3ORsJmVgGMza4",
+          "appId": "1:580253955971:android:72fe08642447c05a5d28b6",
+          "projectId": "xapp-erm8ktvadm9-e859b",
+          "senderId": "580253955971"
+        }
       }
     }
   }
