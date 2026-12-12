@@ -5,7 +5,7 @@
   "rebrands": {
     "tornadotvadm2": {
       "platform": "quick4k",
-      "version": 13,
+      "version": 14,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -36,7 +36,7 @@
           "liveStreamHistoryLimit": 50,
           "homeScreenUpdateTime": 3600,
           "epgUpdateTime": 86400,
-          "refreshContentTime": 60,
+          "refreshContentTime": 360,
           "applicationUrl": "http://t-app2.site/player_api.php"
         },
         "encrypted_string_vpn": {
@@ -57,13 +57,7 @@
         },
         "domains_pool": [
           "https://android.tornado-pro.xyz/iptv/v6/API-V6APK.php"
-        ],
-        "firebase": {
-          "apiKey": "AIzaSyDzfg8oImPHyeTkIwtgvC3yEpkwzJvL9eA",
-          "appId": "1:201949451516:android:9a8639cb0398aae545f379",
-          "projectId": "xapp-tornadotvadm2g1-1f9a8",
-          "senderId": "201949451516"
-        }
+        ]
       }
     }
   }
