@@ -5,7 +5,7 @@
   "rebrands": {
     "eliaapro2adm11": {
       "platform": "quick4k",
-      "version": 2,
+      "version": 3,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -57,7 +57,13 @@
         },
         "domains_pool": [
           "http://android.erm8k.pro/iptv/V6APK/API-V6APK.php"
-        ]
+        ],
+        "firebase": {
+          "apiKey": "AIzaSyA8P9X0npp-LCvDCWcQUWVVS31QyyI9vqc",
+          "appId": "1:107389568412:android:ea345a3ab8b114c1def459",
+          "projectId": "xapp-eliaapro2adm11-f9cb3",
+          "senderId": "107389568412"
+        }
       }
     }
   }
