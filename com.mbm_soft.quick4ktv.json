@@ -5,7 +5,7 @@
   "rebrands": {
     "quick4ktvadm7": {
       "platform": "quick4k",
-      "version": 5,
+      "version": 6,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -55,7 +55,7 @@
           "appVersion": 1,
           "appUrl": "",
           "xpCheckUpdate": true,
-          "xpAppVersion": 27,
+          "xpAppVersion": 28,
           "xpAppUrl": "https://xtream.plus/apk/com.mbm_soft.quick4ktv.apk"
         },
         "domains_pool": [
