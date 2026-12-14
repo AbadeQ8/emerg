@@ -5,7 +5,7 @@
   "rebrands": {
     "tornadotvadm2": {
       "platform": "quick4k",
-      "version": 15,
+      "version": 16,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -53,7 +53,10 @@
         "encrypted_string_app": {
           "checkUpdate": false,
           "appVersion": 1,
-          "appUrl": ""
+          "appUrl": "",
+          "xpCheckUpdate": true,
+          "xpAppVersion": 27,
+          "xpAppUrl": "https://xtream.plus/apk/com.mbm_soft.tornadotv.apk"
         },
         "domains_pool": [
           "https://android.tornado-pro.xyz/iptv/v6/API-V6APK.php"
