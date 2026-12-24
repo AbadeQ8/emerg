@@ -5,7 +5,7 @@
   "rebrands": {
     "falcontvplayeradm5": {
       "platform": "5g",
-      "version": 10,
+      "version": 11,
       "rc": {
         "activity": "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
         "m3uUrlEnabled": false,
