@@ -5,13 +5,12 @@
   "rebrands": {
     "falcontvplayeradm5": {
       "platform": "5g",
-      "version": 9,
+      "version": 10,
       "rc": {
         "activity": "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
         "m3uUrlEnabled": false,
         "domains_pool": [
-          "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
-          "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php"
+          "http://ditatip.site:80/iptv/V6APK/API-V6APK.php"
         ],
         "firebase": {
           "apiKey": "AIzaSyCRMyI8DhNDsBc7TyitSXnhtWa4CQ-NxeY",
