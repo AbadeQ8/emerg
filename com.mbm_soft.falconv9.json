@@ -5,7 +5,7 @@
   "rebrands": {
     "falcontvproadm4": {
       "platform": "quick4k",
-      "version": 21,
+      "version": 22,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
