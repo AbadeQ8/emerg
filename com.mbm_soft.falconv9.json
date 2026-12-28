@@ -5,7 +5,7 @@
   "rebrands": {
     "falcontvproadm4": {
       "platform": "quick4k",
-      "version": 19,
+      "version": 20,
       "rc": {
         "encrypted_string": {
           "useragent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36",
@@ -22,10 +22,6 @@
           "codeServers": [
             {
               "host": "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
-              "xor": "VZkjFv51u129UP37cYaDw"
-            },
-            {
-              "host": "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php",
               "xor": "VZkjFv51u129UP37cYaDw"
             }
           ],
@@ -52,11 +48,6 @@
             "dom": "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
             "url": "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
             "userAgent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36"
-          },
-          {
-            "dom": "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php",
-            "url": "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php",
-            "userAgent": "Mozilla/5.0 (Linux; Android 12; SM) AppleWebKit/537.36"
           }
         ],
         "encrypted_string_app": {
@@ -68,8 +59,7 @@
           "xpAppUrl": "https://xtream.plus/apk/com.mbm_soft.falconv9.apk"
         },
         "domains_pool": [
-          "http://ditatip.site:80/iptv/V6APK/API-V6APK.php",
-          "http://android.ab6ul.site:80/iptv/V6APK/API-V6APK.php"
+          "http://ditatip.site:80/iptv/V6APK/API-V6APK.php"
         ],
         "firebase": {
           "apiKey": "AIzaSyDinsfjueratH-cBDLLnTDWlLdFQjC2ULA",
